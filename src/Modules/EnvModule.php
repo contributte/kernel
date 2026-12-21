@@ -29,7 +29,6 @@ final class EnvModule extends BaseModule
 		$configurator->addStaticParameters($envs);
 
 		// environment variables
-		// @phpstan-ignore assign.propertyType
 		$configurator->onCompile[] = static function (Configurator $configurator, Compiler $compiler) use ($envs): void {
 			$compiler->addConfig(['parameters' => $envs]);
 		};
