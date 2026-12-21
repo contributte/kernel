@@ -31,7 +31,6 @@ final class ConfigModule extends BaseModule
 		]);
 
 		// extensions
-		// @phpstan-ignore assign.propertyType
 		$configurator->onCompile[] = static function (Configurator $configurator, Compiler $compiler): void {
 			$compiler->addExtension('params', new ParametersExtension());
 		};
